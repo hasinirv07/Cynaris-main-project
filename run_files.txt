@@ -1,0 +1,60 @@
+
+FullName                                                                                                                                                 Length
+--------                                                                                                                                                 ------
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\trained\run-20261216T073321Z\config.json                               860
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\trained\run-20261216T073321Z\metadata.json                             924
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\trained\run-20261216T073321Z\model.safetensors                   267835644
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\trained\run-20261216T073321Z\tokenizer.json                         711661
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\trained\run-20261216T073321Z\tokenizer_config.json                     366
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\.gitkeep                                                     2
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T064936Z\training_log.jsonl                   1099
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T064936Z\checkpoint-8\config.json              860
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T064936Z\checkpoint-8\model.safetensors  267835644
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T064936Z\checkpoint-8\optimizer.pt       535731019
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T064936Z\checkpoint-8\rng_state.pth          14455
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T064936Z\checkpoint-8\scheduler.pt            1465
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T064936Z\checkpoint-8\trainer_state.json      1858
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T064936Z\checkpoint-8\training_args.bin       5393
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065030Z\training_log.jsonl                   1100
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065030Z\checkpoint-8\config.json              860
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065030Z\checkpoint-8\model.safetensors  267835644
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065030Z\checkpoint-8\optimizer.pt       535731019
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065030Z\checkpoint-8\rng_state.pth          14455
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065030Z\checkpoint-8\scheduler.pt            1465
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065030Z\checkpoint-8\trainer_state.json      1858
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065030Z\checkpoint-8\training_args.bin       5393
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065148Z\training_log.jsonl                   1101
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065148Z\checkpoint-8\config.json              860
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065148Z\checkpoint-8\model.safetensors  267835644
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065148Z\checkpoint-8\optimizer.pt       535731019
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065148Z\checkpoint-8\rng_state.pth          14455
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065148Z\checkpoint-8\scheduler.pt            1465
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065148Z\checkpoint-8\trainer_state.json      1858
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065148Z\checkpoint-8\training_args.bin       5393
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065320Z\training_log.jsonl                   1101
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065320Z\checkpoint-8\config.json              860
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065320Z\checkpoint-8\model.safetensors  267835644
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065320Z\checkpoint-8\optimizer.pt       535731019
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065320Z\checkpoint-8\rng_state.pth          14455
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065320Z\checkpoint-8\scheduler.pt            1465
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065320Z\checkpoint-8\trainer_state.json      1858
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T065320Z\checkpoint-8\training_args.bin       5393
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T072852Z\training_log.jsonl                   1099
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T072852Z\checkpoint-8\config.json              860
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T072852Z\checkpoint-8\model.safetensors  267835644
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T072852Z\checkpoint-8\optimizer.pt       535731019
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T072852Z\checkpoint-8\rng_state.pth          14455
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T072852Z\checkpoint-8\scheduler.pt            1465
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T072852Z\checkpoint-8\trainer_state.json      1857
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T072852Z\checkpoint-8\training_args.bin       5393
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T073321Z\training_log.jsonl                   1100
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T073321Z\checkpoint-8\config.json              860
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T073321Z\checkpoint-8\model.safetensors  267835644
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T073321Z\checkpoint-8\optimizer.pt       535731019
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T073321Z\checkpoint-8\rng_state.pth          14455
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T073321Z\checkpoint-8\scheduler.pt            1465
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T073321Z\checkpoint-8\trainer_state.json      1858
+C:\Users\dhivi\OneDrive\Desktop\Cynaris main project\sentiment-analysis-india\models\checkpoints\run-20261216T073321Z\checkpoint-8\training_args.bin       5393
+
+
+

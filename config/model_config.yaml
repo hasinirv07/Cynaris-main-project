@@ -1,0 +1,40 @@
+# Transformer model and training hyperparameters.
+# NOTE: no model has been trained yet; these are the settings Milestone 2
+# will use. DistilBERT is the default because it is lighter to fine-tune.
+
+model:
+  default_name: "distilbert-base-uncased"
+  alternatives:
+    bert: "bert-base-uncased"
+  num_labels: 3
+  label2id:
+    negative: 0
+    neutral: 1
+    positive: 2
+  id2label:
+    0: "negative"
+    1: "neutral"
+    2: "positive"
+
+tokenizer:
+  max_length: 128
+  truncation: true
+  padding: "max_length"
+
+training:
+  batch_size: 16
+  eval_batch_size: 32
+  learning_rate: 0.00002
+  epochs: 3
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  early_stopping_patience: 3
+  evaluation_strategy: "epoch"
+  save_strategy: "epoch"
+  load_best_model_at_end: true
+  metric_for_best_model: "macro_f1"
+  device: "auto"            # auto -> cuda if available, else cpu/mps
+
+inference:
+  confidence_warning_threshold: 0.60
+  batch_size: 32

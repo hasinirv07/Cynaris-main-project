@@ -1,0 +1,9 @@
+/* Dashboard styling notes.
+   Streamlit injects its own stylesheet; this file documents brand accents and
+   can be loaded via st.markdown(<style>) when custom theming is desired. */
+
+:root {
+  --sentiment-negative: #d62728;
+  --sentiment-neutral: #7f7f7f;
+  --sentiment-positive: #2ca02c;
+}

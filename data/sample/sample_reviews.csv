@@ -1,0 +1,91 @@
+review_id,product_name,category,review_text,rating,sentiment,source
+SYN-0041,boAt Airdopes,electronics,"<br/>Review of boAt Airdopes: Product matches the description, nothing more to add. Recommended by a friend. &amp; thanks",3,neutral,synthetic
+SYN-0023,Tata Sampann Turmeric,grocery,"Review of Tata Sampann Turmeric: Superb experience, this is my second purchase of the same item. Recommended by a friend.",4,positive,synthetic
+SYN-0056,boAt Airdopes,electronics,"<br/>Review of boAt Airdopes: Theka hai ki product average hai, neither good nor bad. Size fits well. &amp; thanks",3,neutral,synthetic
+SYN-0071,boAt Airdopes,electronics,Review of boAt Airdopes: Poor build quality and the courier delayed the replacement. Recommended by a friend. visit https://example-shop.in/product for details,1,negative,synthetic
+SYN-0001,NoiseFit Smart Watch,electronics,"Review of NoiseFit Smart Watch: Absolutely excellent product, delivery was quick and packing was neat. Purchased in black. visit https://example-shop.in/product for details",4,positive,synthetic
+SYN-0027,Biba Palazzo,clothing,"Review of Biba Palazzo: Great value for the price, would recommend to friends. Bought during the festive sale. 🙂",4,positive,synthetic
+SYN-0040,Mivi 65W Charger,mobile_accessories,"  Review of Mivi 65W Charger: Average quality for the price, delivery was on time though. Ordered a replacement earlier.  ",3,neutral,synthetic
+SYN-0066,Mi Power Bank 20000mAh,electronics,"Review of Mi Power Bank 20000mAh: Completely useless, the strap broke in the first week itself. Delivered to Jaipur. visit https://example-shop.in/product for details",2,negative,synthetic
+SYN-0011,boAt Airdopes,electronics,"Review of boAt Airdopes: Superb experience, this is my second purchase of the same item. Recommended by a friend. visit https://example-shop.in/product for details",4,positive,synthetic
+SYN-0045,Zebronics Earphone,mobile_accessories,"  Review of Zebronics Earphone: It serves the purpose, but the packaging could be better. Bought during the festive sale.  ",3,neutral,synthetic
+SYN-0082,Libas Kurti Set,clothing,"Review of Libas Kurti Set: The item does not match the description at all, waiting for refund. Ordered a replacement earlier. 🙂",2,negative,synthetic
+SYN-0036,Mi Power Bank 20000mAh,electronics,<br/>Review of Mi Power Bank 20000mAh: It's fine for daily use but nothing exceptional. Delivered to Jaipur. &amp; thanks,3,neutral,synthetic
+SYN-0057,Biba Palazzo,clothing,"Review of Biba Palazzo: It serves the purpose, but the packaging could be better. Bought during the festive sale. visit https://example-shop.in/product for details",3,neutral,synthetic
+SYN-0087,Biba Palazzo,clothing,"Review of Biba Palazzo: Quality bahut kharab hai, do not buy this product. Bought during the festive sale. 🙂",1,negative,synthetic
+SYN-0013,Aashirvaad Atta 5kg,grocery,"Review of Aashirvaad Atta 5kg: Absolutely excellent product, delivery was quick and packing was neat. Purchased in black.",4,positive,synthetic
+SYN-0005,Spigen Back Cover,mobile_accessories,"<br/>Review of Spigen Back Cover: Superb experience, this is my second purchase of the same item. Delivered to Bengaluru. &amp; thanks",4,positive,synthetic
+SYN-0019,Prestige Pressure Cooker,home_appliances,"  Review of Prestige Pressure Cooker: Absolutely reliable product, delivery was quick and packing was neat. Gifted to a family member.  ",4,positive,synthetic
+SYN-0029,Philips Mixer Grinder,home_appliances,"  Review of Philips Mixer Grinder: Superb experience, this is my second purchase of the same item. Delivered to Bengaluru.  ",4,positive,synthetic
+SYN-0050,Spigen Back Cover,mobile_accessories,"  Review of Spigen Back Cover: Theka hai ki product average hai, neither good nor bad. Using it every day.  ",3,neutral,synthetic
+SYN-0063,Fortune Sunflower Oil,grocery,"Review of Fortune Sunflower Oil: Quality bahut kharab hai, do not buy this product. Bought during the festive sale.",1,negative,synthetic
+SYN-0074,Philips Mixer Grinder,home_appliances,"  Review of Philips Mixer Grinder: Worst purchase, item was damaged on arrival and support did not respond. Size fits well.  ",2,negative,synthetic
+SYN-0070,Mivi 65W Charger,mobile_accessories,"<br/>Review of Mivi 65W Charger: The item does not match the description at all, waiting for refund. Ordered a replacement earlier. &amp; thanks",2,negative,synthetic
+SYN-0077,Roadster Cotton Shirt,clothing,Review of Roadster Cotton Shirt: Poor build quality and the courier delayed the replacement. Delivered to Bengaluru. 🙂,1,negative,synthetic
+SYN-0031,NoiseFit Smart Watch,electronics,"<br/>Review of NoiseFit Smart Watch: Product is okay, the colour is slightly different, works as described. Purchased in black. &amp; thanks",3,neutral,synthetic
+SYN-0034,Prestige Pressure Cooker,home_appliances,"Review of Prestige Pressure Cooker: Average quality for the price, delivery was on time though. Packaging was standard.",3,neutral,synthetic
+SYN-0012,Biba Palazzo,clothing,Review of Biba Palazzo: Value for money product with good after-sales support. Second order this month. 🙂,5,positive,synthetic
+SYN-0067,Libas Kurti Set,clothing,"Review of Libas Kurti Set: Product stopped working within 2 days, very disappointed. Gifted to a family member. 🙂",1,negative,synthetic
+SYN-0068,Tata Sampann Turmeric,grocery,"Review of Tata Sampann Turmeric: Worst purchase, item was damaged on arrival and support did not respond. Using it every day.",2,negative,synthetic
+SYN-0032,Roadster Cotton Shirt,clothing,"Review of Roadster Cotton Shirt: Theka hai ki product average hai, neither good nor bad. Size fits well. visit https://example-shop.in/product for details",3,neutral,synthetic
+SYN-0076,NoiseFit Smart Watch,electronics,"Review of NoiseFit Smart Watch: The item does not match the description at all, waiting for refund. Packaging was standard. visit https://example-shop.in/product for details",2,negative,synthetic
+SYN-0010,Mivi 65W Charger,mobile_accessories,<br/>Review of Mivi 65W Charger: Excellent build quality and it arrived before the expected date. Ordered a replacement earlier. &amp; thanks,5,positive,synthetic
+SYN-0069,Bajaj Electric Kettle,home_appliances,"  Review of Bajaj Electric Kettle: Quality bahut kharab hai, do not buy this product. Bought two units.  ",1,negative,synthetic
+SYN-0006,Mi Power Bank 20000mAh,electronics,Review of Mi Power Bank 20000mAh: Value for money product with good after-sales support. Delivered to Jaipur. visit https://example-shop.in/product for details,5,positive,synthetic
+SYN-0043,Aashirvaad Atta 5kg,grocery,"Review of Aashirvaad Atta 5kg: Product is okay, the colour is slightly different, works as described. Purchased in black. 🙂",3,neutral,synthetic
+SYN-0048,Fortune Sunflower Oil,grocery,Review of Fortune Sunflower Oil: It's fine for daily use but nothing exceptional. Delivered to Jaipur. 🙂,3,neutral,synthetic
+SYN-0017,Roadster Cotton Shirt,clothing,"Review of Roadster Cotton Shirt: Superb experience, this is my second purchase of the same item. Delivered to Bengaluru. 🙂",4,positive,synthetic
+SYN-0046,NoiseFit Smart Watch,electronics,"<br/>Review of NoiseFit Smart Watch: Average quality for the price, delivery was on time though. Packaging was standard. &amp; thanks",3,neutral,synthetic
+SYN-0035,Spigen Back Cover,mobile_accessories,"  Review of Spigen Back Cover: Product matches the description, nothing more to add. Delivered to Bengaluru.  ",3,neutral,synthetic
+SYN-0008,Tata Sampann Turmeric,grocery,"Review of Tata Sampann Turmeric: Bahut accha product hai, working perfectly since 5 days. Using it every day.",5,positive,synthetic
+SYN-0079,Prestige Pressure Cooker,home_appliances,"  Review of Prestige Pressure Cooker: Product stopped working within 2 days, very disappointed. Gifted to a family member.  ",1,negative,synthetic
+SYN-0028,Aashirvaad Atta 5kg,grocery,Review of Aashirvaad Atta 5kg: Excellent build quality and it arrived before the expected date. Packaging was standard.,5,positive,synthetic
+SYN-0020,Spigen Back Cover,mobile_accessories,"<br/>Review of Spigen Back Cover: Bahut accha product hai, working perfectly since 5 days. Using it every day. &amp; thanks",5,positive,synthetic
+SYN-0085,Mivi 65W Charger,mobile_accessories,"<br/>Review of Mivi 65W Charger: Product stopped working within 2 days, very disappointed. Purchased in black. &amp; thanks",1,negative,synthetic
+SYN-0026,boAt Airdopes,electronics,"Review of boAt Airdopes: Bahut accha product hai, working perfectly since 5 days. Size fits well. visit https://example-shop.in/product for details",5,positive,synthetic
+SYN-0054,Bajaj Electric Kettle,home_appliances,Review of Bajaj Electric Kettle: It's fine for daily use but nothing exceptional. Second order this month.,3,neutral,synthetic
+SYN-0014,Philips Mixer Grinder,home_appliances,"  Review of Philips Mixer Grinder: Bahut accha product hai, working perfectly since 5 days. Size fits well.  ",5,positive,synthetic
+SYN-0025,Mivi 65W Charger,mobile_accessories,"<br/>Review of Mivi 65W Charger: Absolutely excellent product, delivery was quick and packing was neat. Purchased in black. &amp; thanks",4,positive,synthetic
+SYN-0004,Prestige Pressure Cooker,home_appliances,  Review of Prestige Pressure Cooker: Excellent build quality and it arrived before the expected date. Packaging was standard.  ,5,positive,synthetic
+SYN-0018,Fortune Sunflower Oil,grocery,Review of Fortune Sunflower Oil: Value for money product with good after-sales support. Delivered to Jaipur.,5,positive,synthetic
+SYN-0039,Bajaj Electric Kettle,home_appliances,"Review of Bajaj Electric Kettle: It serves the purpose, but the packaging could be better. Bought two units.",3,neutral,synthetic
+SYN-0009,Bajaj Electric Kettle,home_appliances,"  Review of Bajaj Electric Kettle: Great value for the price, would recommend to friends. Bought two units.  ",4,positive,synthetic
+SYN-0088,Aashirvaad Atta 5kg,grocery,"Review of Aashirvaad Atta 5kg: The item does not match the description at all, waiting for refund. Packaging was standard.",2,negative,synthetic
+SYN-0007,Libas Kurti Set,clothing,"Review of Libas Kurti Set: Absolutely reliable product, delivery was quick and packing was neat. Gifted to a family member. 🙂",4,positive,synthetic
+SYN-0065,Spigen Back Cover,mobile_accessories,<br/>Review of Spigen Back Cover: Poor build quality and the courier delayed the replacement. Delivered to Bengaluru. &amp; thanks,1,negative,synthetic
+SYN-0037,Libas Kurti Set,clothing,"Review of Libas Kurti Set: Product is okay, the colour is slightly different, works as described. Gifted to a family member. visit https://example-shop.in/product for details",3,neutral,synthetic
+SYN-0081,Mi Power Bank 20000mAh,electronics,"Review of Mi Power Bank 20000mAh: Quality bahut kharab hai, do not buy this product. Bought two units. visit https://example-shop.in/product for details",1,negative,synthetic
+SYN-0090,Zebronics Earphone,mobile_accessories,"<br/>Review of Zebronics Earphone: Completely useless, the strap broke in the first week itself. Delivered to Jaipur. &amp; thanks",2,negative,synthetic
+SYN-0055,Mivi 65W Charger,mobile_accessories,"  Review of Mivi 65W Charger: Product is okay, the colour is slightly different, works as described. Purchased in black.  ",3,neutral,synthetic
+SYN-0044,Philips Mixer Grinder,home_appliances,"Review of Philips Mixer Grinder: Theka hai ki product average hai, neither good nor bad. Size fits well.",3,neutral,synthetic
+SYN-0051,Mi Power Bank 20000mAh,electronics,"<br/>Review of Mi Power Bank 20000mAh: It serves the purpose, but the packaging could be better. Bought two units. &amp; thanks",3,neutral,synthetic
+SYN-0047,Roadster Cotton Shirt,clothing,"Review of Roadster Cotton Shirt: Product matches the description, nothing more to add. Delivered to Bengaluru. visit https://example-shop.in/product for details",3,neutral,synthetic
+SYN-0062,Roadster Cotton Shirt,clothing,"Review of Roadster Cotton Shirt: Worst purchase, item was damaged on arrival and support did not respond. Size fits well. 🙂",2,negative,synthetic
+SYN-0089,Philips Mixer Grinder,home_appliances,  Review of Philips Mixer Grinder: Poor build quality and the courier delayed the replacement. Delivered to Bengaluru.  ,1,negative,synthetic
+SYN-0016,NoiseFit Smart Watch,electronics,Review of NoiseFit Smart Watch: Excellent build quality and it arrived before the expected date. Packaging was standard. visit https://example-shop.in/product for details,5,positive,synthetic
+SYN-0073,Aashirvaad Atta 5kg,grocery,"Review of Aashirvaad Atta 5kg: Product stopped working within 2 days, very disappointed. Purchased in black.",1,negative,synthetic
+SYN-0042,Biba Palazzo,clothing,Review of Biba Palazzo: It's fine for daily use but nothing exceptional. Second order this month. visit https://example-shop.in/product for details,3,neutral,synthetic
+SYN-0059,Philips Mixer Grinder,home_appliances,"Review of Philips Mixer Grinder: Product matches the description, nothing more to add. Delivered to Bengaluru.",3,neutral,synthetic
+SYN-0049,Prestige Pressure Cooker,home_appliances,"Review of Prestige Pressure Cooker: Product is okay, the colour is slightly different, works as described. Gifted to a family member.",3,neutral,synthetic
+SYN-0080,Spigen Back Cover,mobile_accessories,"<br/>Review of Spigen Back Cover: Worst purchase, item was damaged on arrival and support did not respond. Using it every day. &amp; thanks",2,negative,synthetic
+SYN-0058,Aashirvaad Atta 5kg,grocery,"Review of Aashirvaad Atta 5kg: Average quality for the price, delivery was on time though. Packaging was standard. 🙂",3,neutral,synthetic
+SYN-0033,Fortune Sunflower Oil,grocery,"Review of Fortune Sunflower Oil: It serves the purpose, but the packaging could be better. Bought during the festive sale. 🙂",3,neutral,synthetic
+SYN-0086,boAt Airdopes,electronics,"Review of boAt Airdopes: Worst purchase, item was damaged on arrival and support did not respond. Size fits well. visit https://example-shop.in/product for details",2,negative,synthetic
+SYN-0060,Zebronics Earphone,mobile_accessories,  Review of Zebronics Earphone: It's fine for daily use but nothing exceptional. Delivered to Jaipur.  ,3,neutral,synthetic
+SYN-0064,Prestige Pressure Cooker,home_appliances,"  Review of Prestige Pressure Cooker: The item does not match the description at all, waiting for refund. Packaging was standard.  ",2,negative,synthetic
+SYN-0078,Fortune Sunflower Oil,grocery,"Review of Fortune Sunflower Oil: Completely useless, the strap broke in the first week itself. Delivered to Jaipur.",2,negative,synthetic
+SYN-0038,Tata Sampann Turmeric,grocery,"Review of Tata Sampann Turmeric: Theka hai ki product average hai, neither good nor bad. Using it every day. 🙂",3,neutral,synthetic
+SYN-0030,Zebronics Earphone,mobile_accessories,<br/>Review of Zebronics Earphone: Value for money product with good after-sales support. Delivered to Jaipur. &amp; thanks,5,positive,synthetic
+SYN-0002,Roadster Cotton Shirt,clothing,"Review of Roadster Cotton Shirt: Bahut accha product hai, working perfectly since 5 days. Size fits well. 🙂",5,positive,synthetic
+SYN-0053,Tata Sampann Turmeric,grocery,"Review of Tata Sampann Turmeric: Product matches the description, nothing more to add. Recommended by a friend. 🙂",3,neutral,synthetic
+SYN-0022,Libas Kurti Set,clothing,Review of Libas Kurti Set: Excellent build quality and it arrived before the expected date. Ordered a replacement earlier. 🙂,5,positive,synthetic
+SYN-0003,Fortune Sunflower Oil,grocery,"Review of Fortune Sunflower Oil: Great value for the price, would recommend to friends. Bought during the festive sale.",4,positive,synthetic
+SYN-0024,Bajaj Electric Kettle,home_appliances,  Review of Bajaj Electric Kettle: Value for money product with good after-sales support. Second order this month.  ,5,positive,synthetic
+SYN-0084,Bajaj Electric Kettle,home_appliances,"  Review of Bajaj Electric Kettle: Completely useless, the strap broke in the first week itself. Second order this month.  ",2,negative,synthetic
+SYN-0075,Zebronics Earphone,mobile_accessories,"<br/>Review of Zebronics Earphone: Quality bahut kharab hai, do not buy this product. Bought during the festive sale. &amp; thanks",1,negative,synthetic
+SYN-0083,Tata Sampann Turmeric,grocery,Review of Tata Sampann Turmeric: Poor build quality and the courier delayed the replacement. Recommended by a friend.,1,negative,synthetic
+SYN-0021,Mi Power Bank 20000mAh,electronics,"Review of Mi Power Bank 20000mAh: Great value for the price, would recommend to friends. Bought two units. visit https://example-shop.in/product for details",4,positive,synthetic
+SYN-0061,NoiseFit Smart Watch,electronics,"Review of NoiseFit Smart Watch: Product stopped working within 2 days, very disappointed. Purchased in black. visit https://example-shop.in/product for details",1,negative,synthetic
+SYN-0072,Biba Palazzo,clothing,"Review of Biba Palazzo: Completely useless, the strap broke in the first week itself. Second order this month. 🙂",2,negative,synthetic
+SYN-0015,Zebronics Earphone,mobile_accessories,"<br/>Review of Zebronics Earphone: Great value for the price, would recommend to friends. Bought during the festive sale. &amp; thanks",4,positive,synthetic
+SYN-0052,Libas Kurti Set,clothing,"Review of Libas Kurti Set: Average quality for the price, delivery was on time though. Ordered a replacement earlier. visit https://example-shop.in/product for details",3,neutral,synthetic

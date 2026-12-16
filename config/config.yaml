@@ -1,0 +1,65 @@
+# Core project configuration (paths, splitting, cleaning, labelling).
+# All paths are relative to the project root (sentiment-analysis-india/).
+
+project:
+  name: "sentiment-analysis-india"
+  description: "Sentiment classification of Indian e-commerce product reviews"
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  external_data: "data/external"
+  sample_data: "data/sample/sample_reviews.csv"
+  models_trained: "models/trained"
+  model_checkpoints: "models/checkpoints"
+  model_pretrained: "models/pretrained"
+  reports_figures: "reports/figures"
+  reports_metrics: "reports/metrics"
+  logs: "logs"
+
+data:
+  # Columns the pipeline expects in a raw review dataset.
+  required_columns:
+    - "review_id"
+    - "product_name"
+    - "category"
+    - "review_text"
+    - "rating"
+    - "sentiment"
+  allowed_labels: ["positive", "negative", "neutral"]
+  # Rating -> sentiment mapping, applied ONLY when the sentiment column is
+  # missing or unusable. Documented in README.md ("Label mapping").
+  rating_to_sentiment:
+    negative_max: 2      # rating <= 2  -> negative
+    neutral_rating: 3    # rating == 3  -> neutral
+    positive_min: 4      # rating >= 4  -> positive
+  rating_min: 1
+  rating_max: 5
+
+splitting:
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  # test_fraction is the remainder (0.15).
+  stratified: true
+
+cleaning:
+  drop_duplicates: true
+  drop_missing_review_text: true
+  strip_html: true
+  remove_urls: true
+  remove_mentions: true
+  collapse_whitespace: true
+  squeeze_repeated_punctuation: true
+  expand_contractions: true
+  remove_emoji: true
+  lowercase: false          # HuggingFace uncased tokenizers lowercase internally.
+  min_review_length_chars: 3
+
+reproducibility:
+  seed: 42
+
+outputs:
+  train_file: "train_reviews.csv"
+  validation_file: "validation_reviews.csv"
+  test_file: "test_reviews.csv"
+  data_summary_file: "data_summary.json"

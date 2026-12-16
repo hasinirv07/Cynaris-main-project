@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.hf_cache/
+
+# Data: keep directories, ignore generated artifacts
+data/raw/*
+data/processed/*
+data/external/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# Models: ignore binaries, keep folder placeholders
+models/pretrained/*
+models/trained/*
+models/checkpoints/*
+!models/pretrained/.gitkeep
+!models/trained/.gitkeep
+!models/checkpoints/.gitkeep
+
+# Logs and reports
+logs/*
+!logs/.gitkeep
+reports/figures/*
+reports/metrics/*
+!reports/figures/.gitkeep
+!reports/metrics/.gitkeep
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# SQLite prediction database (generated at runtime)
+database/
+*.db
+.pytest_cache/
+
+# Stray capture logs from local runs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
